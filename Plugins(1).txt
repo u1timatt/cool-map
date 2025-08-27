@@ -1,0 +1,1 @@
+("CUSTOM_ROOM_ID":"https://raw.githubusercontent.com/u1timatt/secret_lab/refs/heads/main/SCP%20Secret%20Lab.lua","ZoneInfo":("LCZ":("hasblackout":Y,"hasdecontamination":Y),"HCZ-EZ":("hasblackout":Y)),"Tiles":("LCZ":(),"HCZ-EZ":()),"Zones":("LCZ","HCZ-EZ"))
